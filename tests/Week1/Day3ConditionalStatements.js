@@ -1,4 +1,4 @@
-const i=10;
+const i=21;
 
 function isOddOrEven(i){
     if (i/2)
